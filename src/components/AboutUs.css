@@ -1,0 +1,24 @@
+.about {
+    background-color: #f5fffa;
+    padding: 80px 40px;
+}
+
+.about h1 {
+    text-align: center;
+    /* color: rgb(67, 190, 190); */
+    color: black;
+    font-family: sans-serif;
+    font-size: 50px;
+    padding-bottom: 20px;
+}
+
+.about h2 {
+    font-size: xx-large;
+    padding: 35px 0 5px 0;
+    color: rgb(117, 117, 117);
+}
+
+.about p {
+    font-size: large;
+    color: rgb(155, 154, 154);
+}
