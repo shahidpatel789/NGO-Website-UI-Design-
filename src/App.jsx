@@ -17,7 +17,7 @@ const App = () => {
                     <h1>Patel Foundation</h1>
                     <nav className="navigation">
                         <ul>
-                            <li><Link to="/home">Home</Link></li>
+                            <li><Link to="/">Home</Link></li>
                             <li><Link to="/aboutus ">About Us</Link></li>
                             <li><Link to="/volunteer">Volunteer</Link></li>
                             <li><Link to="/contact">Contact</Link></li>
@@ -25,7 +25,7 @@ const App = () => {
                     </nav>
                 </header>
                 <Routes>
-                    <Route path="/home" element={<Home />}></Route>
+                    <Route path="/" element={<Home />}></Route>
                     <Route path="/aboutus" element={<AboutUs />}></Route>
                     <Route path="/volunteer" element={<Volunteer />}></Route>
                     <Route path="/contact" element={<Contact />}></Route>
